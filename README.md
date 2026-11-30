@@ -9,8 +9,6 @@ A Chrome extension that copies the current tab's URL to the clipboard with a key
   <img src="docs/toast-dark.png" width="49%" alt="Confirmation pill on a dark page with a long URL">
 </p>
 
-A reimplementation of [Ctrl_Shift_C](https://github.com/TheTahsinShahriar/Ctrl_Shift_C) with a different set of tradeoffs. No code was copied from it.
-
 ## Install
 
 ```sh
