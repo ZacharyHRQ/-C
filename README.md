@@ -9,6 +9,7 @@ A Chrome extension that copies the current tab's URL to the clipboard with a key
   <img src="docs/toast-dark.png" width="49%" alt="Confirmation pill on a dark page with a long URL">
 </p>
 
+An independent reimplementation of [Ctrl_Shift_C](https://github.com/TheTahsinShahriar/Ctrl_Shift_C) with a different set of tradeoffs. No code was copied from it.
 
 ## Install
 
@@ -65,21 +66,6 @@ Badges are set per tab ID, so a stale check disappears with the tab it belonged 
 
 The service worker shows `✓` only when the offscreen document reports that the clipboard write returned true. The offscreen document responds synchronously with the real result, so a success message always corresponds to a write that happened.
 
-## Comparison
-
-| | Ctrl_Shift_C | Quick Copy |
-|---|---|---|
-| Runtime JS | ~1.6 KB | ~8.0 KB |
-| Permissions | 4 | 4 |
-| Host permissions | `<all_urls>` | none |
-| Host-access install warning | yes | no |
-| Injects into page | to reach the clipboard | only to draw the toast |
-| Works on `chrome://` | yes | no (one-line opt-in) |
-| Copy confirmation | none in the code | badge and in-page pill |
-| Build step | none | `tsc` |
-
-This version ships more JavaScript than the original, mostly because the toast accounts for about 3.6 KB of the 8 KB and almost all of that is CSS. The reduction is in the permission model: no host permissions, no standing page access, and the page is only touched after a copy has already succeeded.
-
 ## Development
 
 ```sh
@@ -92,4 +78,4 @@ To check it by hand, load `dist/`, press `⌘⇧C` on a normal page and confirm 
 
 ## License
 
-GPL-3.0. 
+GPL-3.0. This project contains no code from Ctrl_Shift_C. I chose the same license as the original so both tools carry the same terms.
