@@ -2,12 +2,14 @@
 
 A Chrome extension that copies the current tab's URL to the clipboard with a key combination. It has no popup and no options page, and it shows a small confirmation pill at the bottom of the page once the copy succeeds.
 
-`⌘⇧C` copies the URL. `⌘⇧M` copies it as `[Page title](url)`.
+`⌘⇧C` copies the URL (`Ctrl+Shift+C` on Windows and Linux). `⌘⇧M` copies it as `[Page title](url)`.
 
 <p align="center">
   <img src="docs/toast-light.png" width="49%" alt="Confirmation pill on a light page">
   <img src="docs/toast-dark.png" width="49%" alt="Confirmation pill on a dark page with a long URL">
 </p>
+
+An independent reimplementation of [Ctrl_Shift_C](https://github.com/TheTahsinShahriar/Ctrl_Shift_C) with a different set of tradeoffs. No code was copied from it.
 
 ## Install
 
@@ -91,5 +93,4 @@ To check it by hand, load `dist/`, press `⌘⇧C` on a normal page and confirm 
 
 ## License
 
-GPL-3.0 
-
+GPL-3.0. This project contains no code from Ctrl_Shift_C. I chose the same license as the original so both tools carry the same terms.
