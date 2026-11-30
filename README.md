@@ -93,4 +93,5 @@ To check it by hand, load `dist/`, press `⌘⇧C` on a normal page and confirm 
 
 ## License
 
-GPL-3.0, matching the project this reimplements. No code was copied from it.
+GPL-3.0 
+
